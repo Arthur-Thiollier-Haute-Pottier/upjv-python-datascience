@@ -1,6 +1,4 @@
-
-
-README = """# Python & Data Science — UPJV Amiens
+# Python & Data Science — UPJV Amiens
 
 **Étudiant·e :** Arthur Thiollier Haute-Pottier
 **Formation :** M1 Économie
@@ -29,6 +27,5 @@ Python & Data Science réalisés sur Google Colab.
 ## Crédits
 
 Cours de M. Guéry — Faculté d'Économie, UPJV
-"""
 
-print(README)
+
